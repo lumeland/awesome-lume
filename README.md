@@ -190,3 +190,4 @@ See the [Showcase](https://lume.land/showcase/) for real examples.
 - [Aoba](https://deno.land/x/aoba) Fediverse Integration.
 - 🔥 [Attributes](https://lume.land/plugins/attributes/)
 - [Openring](https://github.com/pixeldesu/lume_openring) A plugin that fetches articles from other blogs to be linked on your site
+- [Plandalf](https://github.com/plandalf/lume-plugin-plandalf) Buy buttons, checkouts and deadline timers. Needs a Plandalf account.
